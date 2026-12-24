@@ -1,0 +1,124 @@
+{
+  "purpose": "Ablation on ogbn-arxiv, five seeds",
+  "cpu_tests": [
+    "tests.test_sliding_window_driver",
+    "tests.test_coordinator"
+  ],
+  "jobs": [
+    {
+      "id": "arxiv_ablation_41169",
+      "script": "sensitivity_ablation.py",
+      "argv": [
+        "--dataset",
+        "ogbn_arxiv",
+        "--data-root",
+        "{data}/ogbn_arxiv",
+        "--model-seed",
+        "41169",
+        "--shards",
+        "20",
+        "--deletions",
+        "64",
+        "--repeats",
+        "3",
+        "--arms",
+        "deltacache_w4_p4",
+        "base_w4_p4",
+        "deltacache_no_norm_cache_w4_p4",
+        "deltacache_no_speculation_w4_p4"
+      ]
+    },
+    {
+      "id": "arxiv_ablation_43149",
+      "script": "sensitivity_ablation.py",
+      "argv": [
+        "--dataset",
+        "ogbn_arxiv",
+        "--data-root",
+        "{data}/ogbn_arxiv",
+        "--model-seed",
+        "43149",
+        "--shards",
+        "20",
+        "--deletions",
+        "64",
+        "--repeats",
+        "3",
+        "--arms",
+        "deltacache_w4_p4",
+        "base_w4_p4",
+        "deltacache_no_norm_cache_w4_p4",
+        "deltacache_no_speculation_w4_p4"
+      ]
+    },
+    {
+      "id": "arxiv_ablation_56930",
+      "script": "sensitivity_ablation.py",
+      "argv": [
+        "--dataset",
+        "ogbn_arxiv",
+        "--data-root",
+        "{data}/ogbn_arxiv",
+        "--model-seed",
+        "56930",
+        "--shards",
+        "20",
+        "--deletions",
+        "64",
+        "--repeats",
+        "3",
+        "--arms",
+        "deltacache_w4_p4",
+        "base_w4_p4",
+        "deltacache_no_norm_cache_w4_p4",
+        "deltacache_no_speculation_w4_p4"
+      ]
+    },
+    {
+      "id": "arxiv_ablation_1937077964",
+      "script": "sensitivity_ablation.py",
+      "argv": [
+        "--dataset",
+        "ogbn_arxiv",
+        "--data-root",
+        "{data}/ogbn_arxiv",
+        "--model-seed",
+        "1937077964",
+        "--shards",
+        "20",
+        "--deletions",
+        "64",
+        "--repeats",
+        "3",
+        "--arms",
+        "deltacache_w4_p4",
+        "base_w4_p4",
+        "deltacache_no_norm_cache_w4_p4",
+        "deltacache_no_speculation_w4_p4"
+      ]
+    },
+    {
+      "id": "arxiv_ablation_971795675",
+      "script": "sensitivity_ablation.py",
+      "argv": [
+        "--dataset",
+        "ogbn_arxiv",
+        "--data-root",
+        "{data}/ogbn_arxiv",
+        "--model-seed",
+        "971795675",
+        "--shards",
+        "20",
+        "--deletions",
+        "64",
+        "--repeats",
+        "3",
+        "--arms",
+        "deltacache_w4_p4",
+        "base_w4_p4",
+        "deltacache_no_norm_cache_w4_p4",
+        "deltacache_no_speculation_w4_p4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "streams": {
+    "cora": {
+      "41169": {
+        "1": {
+          "formal-degree-weighted-quartet-v1": "9652474844074402226",
+          "formal-uniform-owner-quartet-v2": "10095494375361337305",
+          "formal-repeated-owner-quartet-v2": "592466960456700900",
+          "formal-community-localized-quartet-v2": "6802416729143416621"
+        },
+        "10": {
+          "formal-degree-weighted-quartet-v1": "9652474844074402226",
+          "formal-uniform-owner-quartet-v2": "10095494375361337305",
+          "formal-repeated-owner-quartet-v2": "592466960456700900",
+          "formal-community-localized-quartet-v2": "6802416729143416621"
+        }
+      },
+      "43149": {
+        "1": {
+          "formal-degree-weighted-quartet-v1": "8197868542484716880",
+          "formal-uniform-owner-quartet-v2": "1627163972006336665",
+          "formal-repeated-owner-quartet-v2": "6784731232335632260",
+          "formal-community-localized-quartet-v2": "10666434165404285505"
+        },
+        "10": {
+          "formal-degree-weighted-quartet-v1": "8197868542484716880",
+          "formal-uniform-owner-quartet-v2": "1627163972006336665",
+          "formal-repeated-owner-quartet-v2": "6784731232335632260",
+          "formal-community-localized-quartet-v2": "10666434165404285505"
+        }
+      },
+      "56930": {
+        "1": {
+          "formal-degree-weighted-quartet-v1": "2957259033756646927",
+          "formal-uniform-owner-quartet-v2": "14210861092654156306",
+          "formal-repeated-owner-quartet-v2": "13907588905374088388",
+          "formal-community-localized-quartet-v2": "4511721364651582633"
+        },
+        "10": {
+          "formal-degree-weighted-quartet-v1": "2957259033756646927",
+          "formal-uniform-owner-quartet-v2": "14210861092654156306",
+          "formal-repeated-owner-quartet-v2": "13907588905374088388",
+          "formal-community-localized-quartet-v2": "4511721364651582633"
+        }
+      }
+    },
+    "pubmed": {
+      "41169": {
+        "1": {
+          "formal-degree-weighted-quartet-v1": "7473909561207279097",
+          "formal-uniform-owner-quartet-v2": "6600643237681125961",
+          "formal-repeated-owner-quartet-v2": "1627859602754029221",
+          "formal-community-localized-quartet-v2": "3145080139087990527"
+        },
+        "10": {
+          "formal-degree-weighted-quartet-v1": "7473909561207279097",
+          "formal-uniform-owner-quartet-v2": "6600643237681125961",
+          "formal-repeated-owner-quartet-v2": "1627859602754029221",
+          "formal-community-localized-quartet-v2": "3145080139087990527"
+        }
+      },
+      "43149": {
+        "1": {
+          "formal-degree-weighted-quartet-v1": "12191097779891969850",
+          "formal-uniform-owner-quartet-v2": "13704034423678964146",
+          "formal-repeated-owner-quartet-v2": "9190972693167042333",
+          "formal-community-localized-quartet-v2": "3171850846667230893"
+        },
+        "10": {
+          "formal-degree-weighted-quartet-v1": "12191097779891969850",
+          "formal-uniform-owner-quartet-v2": "13704034423678964146",
+          "formal-repeated-owner-quartet-v2": "9190972693167042333",
+          "formal-community-localized-quartet-v2": "3171850846667230893"
+        }
+      },
+      "56930": {
+        "1": {
+          "formal-degree-weighted-quartet-v1": "17746688874578363255",
+          "formal-uniform-owner-quartet-v2": "18109201449555196581",
+          "formal-repeated-owner-quartet-v2": "13831338707327010839",
+          "formal-community-localized-quartet-v2": "5171744811619194291"
+        },
+        "10": {
+          "formal-degree-weighted-quartet-v1": "17746688874578363255",
+          "formal-uniform-owner-quartet-v2": "18109201449555196581",
+          "formal-repeated-owner-quartet-v2": "13831338707327010839",
+          "formal-community-localized-quartet-v2": "5171744811619194291"
+        }
+      }
+    }
+  }
+}

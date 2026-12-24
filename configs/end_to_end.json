@@ -1,0 +1,209 @@
+{
+  "purpose": "End-to-end time and resources: two graphs, five preregistered seed units",
+  "cpu_tests": [
+    "tests.test_sliding_window_driver",
+    "tests.test_coordinator"
+  ],
+  "jobs": [
+    {
+      "id": "cora_unit0",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "cora",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "0",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "pubmed_unit0",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "0",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "cora_unit1",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "cora",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "1",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "pubmed_unit1",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "1",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "cora_unit2",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "cora",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "2",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "pubmed_unit2",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "2",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "cora_unit3",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "cora",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "3",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "pubmed_unit3",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "3",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "cora_unit4",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "cora",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "4",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    },
+    {
+      "id": "pubmed_unit4",
+      "script": "end_to_end.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--registry",
+        "{configs}/seeds_end_to_end.json",
+        "--method-config",
+        "{configs}/deltacache.json",
+        "--seed-unit",
+        "4",
+        "--arms",
+        "deltacache",
+        "parallel_reference_w4",
+        "distinct_owner_batch_w4"
+      ]
+    }
+  ]
+}

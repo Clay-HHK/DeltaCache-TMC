@@ -1,0 +1,12 @@
+{
+  "status": "LOCKED",
+  "method": "deltacache",
+  "config": {
+    "coordinator": "deltacache",
+    "method": "no_new",
+    "repair": true,
+    "same_owner": "parallel",
+    "validator": "owner_scope",
+    "window": 4
+  }
+}

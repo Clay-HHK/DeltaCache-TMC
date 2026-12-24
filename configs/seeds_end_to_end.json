@@ -1,0 +1,116 @@
+{
+  "schema": "r2-confirmation-seeds/v1",
+  "namespace": "deltacache-r2-independent-confirmation/20260928/v1",
+  "selection": "SHA256 first 8 bytes big endian; model seed mapped to 1..2**31-2; no outcome search",
+  "datasets": [
+    "cora",
+    "pubmed"
+  ],
+  "workloads": [
+    "formal-uniform-owner-quartet-v2",
+    "formal-repeated-owner-quartet-v2",
+    "formal-community-localized-quartet-v2",
+    "formal-degree-weighted-quartet-v1"
+  ],
+  "units": [
+    {
+      "unit": 0,
+      "model_seed": 1937077964,
+      "streams": {
+        "cora": {
+          "formal-uniform-owner-quartet-v2": 3381278253622345681,
+          "formal-repeated-owner-quartet-v2": 14749672530328177118,
+          "formal-community-localized-quartet-v2": 3971245973785818661,
+          "formal-degree-weighted-quartet-v1": 1140873734573178695
+        },
+        "pubmed": {
+          "formal-uniform-owner-quartet-v2": 769781881335910041,
+          "formal-repeated-owner-quartet-v2": 7755334727510508417,
+          "formal-community-localized-quartet-v2": 11419112087838157662,
+          "formal-degree-weighted-quartet-v1": 17536949019611219777
+        }
+      }
+    },
+    {
+      "unit": 1,
+      "model_seed": 971795675,
+      "streams": {
+        "cora": {
+          "formal-uniform-owner-quartet-v2": 3239831138248103697,
+          "formal-repeated-owner-quartet-v2": 6235635884733654636,
+          "formal-community-localized-quartet-v2": 2112245233376773840,
+          "formal-degree-weighted-quartet-v1": 4320962576312507955
+        },
+        "pubmed": {
+          "formal-uniform-owner-quartet-v2": 7033834724799608056,
+          "formal-repeated-owner-quartet-v2": 2340153179799329491,
+          "formal-community-localized-quartet-v2": 15926255594412276996,
+          "formal-degree-weighted-quartet-v1": 18435709764395950158
+        }
+      }
+    },
+    {
+      "unit": 2,
+      "model_seed": 1391470037,
+      "streams": {
+        "cora": {
+          "formal-uniform-owner-quartet-v2": 6302117988278384073,
+          "formal-repeated-owner-quartet-v2": 1609245119215630856,
+          "formal-community-localized-quartet-v2": 13093908861380834227,
+          "formal-degree-weighted-quartet-v1": 11651008830082789648
+        },
+        "pubmed": {
+          "formal-uniform-owner-quartet-v2": 13167986746164018091,
+          "formal-repeated-owner-quartet-v2": 10209788213892152228,
+          "formal-community-localized-quartet-v2": 15663150337801386212,
+          "formal-degree-weighted-quartet-v1": 6000663761377560638
+        }
+      }
+    },
+    {
+      "unit": 3,
+      "model_seed": 1210935200,
+      "streams": {
+        "cora": {
+          "formal-uniform-owner-quartet-v2": 8840285970402778546,
+          "formal-repeated-owner-quartet-v2": 7545091859784531930,
+          "formal-community-localized-quartet-v2": 409579303633311893,
+          "formal-degree-weighted-quartet-v1": 13574086507919587475
+        },
+        "pubmed": {
+          "formal-uniform-owner-quartet-v2": 7881711999865197488,
+          "formal-repeated-owner-quartet-v2": 10302729691931980178,
+          "formal-community-localized-quartet-v2": 8740718206997324810,
+          "formal-degree-weighted-quartet-v1": 2260916675086165164
+        }
+      }
+    },
+    {
+      "unit": 4,
+      "model_seed": 1182665058,
+      "streams": {
+        "cora": {
+          "formal-uniform-owner-quartet-v2": 5945074819668576476,
+          "formal-repeated-owner-quartet-v2": 6728701621617830154,
+          "formal-community-localized-quartet-v2": 702173374888047557,
+          "formal-degree-weighted-quartet-v1": 6953455306187889962
+        },
+        "pubmed": {
+          "formal-uniform-owner-quartet-v2": 10327202217962783149,
+          "formal-repeated-owner-quartet-v2": 11896195732826023139,
+          "formal-community-localized-quartet-v2": 15530290405763071230,
+          "formal-degree-weighted-quartet-v1": 16589937644526832618
+        }
+      }
+    }
+  ],
+  "deletions": 64,
+  "timing_repeats": 3,
+  "arms": 2,
+  "expected_timings": 240,
+  "window": 4,
+  "workers": 4,
+  "active_shards": 20,
+  "epochs": 100,
+  "query_delete_ratio": 1
+}

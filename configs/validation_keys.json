@@ -1,0 +1,129 @@
+{
+  "purpose": "Validation keys on the group-aggregation backend",
+  "cpu_tests": [
+    "tests.test_sliding_window_driver",
+    "tests.test_coordinator"
+  ],
+  "jobs": [
+    {
+      "id": "pubmed_56930_g1_w2",
+      "script": "validation_keys.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--model-seed",
+        "56930",
+        "--deletions",
+        "16",
+        "--group-size",
+        "1",
+        "--window",
+        "2",
+        "--validation-repeats",
+        "10"
+      ]
+    },
+    {
+      "id": "pubmed_56930_g1_w4",
+      "script": "validation_keys.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--model-seed",
+        "56930",
+        "--deletions",
+        "16",
+        "--group-size",
+        "1",
+        "--window",
+        "4",
+        "--validation-repeats",
+        "10"
+      ]
+    },
+    {
+      "id": "pubmed_56930_g4_w2",
+      "script": "validation_keys.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--model-seed",
+        "56930",
+        "--deletions",
+        "16",
+        "--group-size",
+        "4",
+        "--window",
+        "2",
+        "--validation-repeats",
+        "10"
+      ]
+    },
+    {
+      "id": "pubmed_56930_g4_w4",
+      "script": "validation_keys.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--model-seed",
+        "56930",
+        "--deletions",
+        "16",
+        "--group-size",
+        "4",
+        "--window",
+        "4",
+        "--validation-repeats",
+        "10"
+      ]
+    },
+    {
+      "id": "pubmed_56930_g20_w2",
+      "script": "validation_keys.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--model-seed",
+        "56930",
+        "--deletions",
+        "16",
+        "--group-size",
+        "20",
+        "--window",
+        "2",
+        "--validation-repeats",
+        "10"
+      ]
+    },
+    {
+      "id": "pubmed_56930_g20_w4",
+      "script": "validation_keys.py",
+      "argv": [
+        "--dataset",
+        "pubmed",
+        "--data-root",
+        "{data}/Planetoid",
+        "--model-seed",
+        "56930",
+        "--deletions",
+        "16",
+        "--group-size",
+        "20",
+        "--window",
+        "4",
+        "--validation-repeats",
+        "10"
+      ]
+    }
+  ]
+}
